@@ -77,6 +77,27 @@ body {
     margin-right: 50px;
 }
 
+.roadmap-text {
+    max-width: 850px;
+    margin: 0 auto;
+    line-height: 1.85;
+    text-align: left;
+}
+
+.roadmap-text p {
+    margin-bottom: 24px;
+    text-indent: 2em;
+}
+
+.roadmap-text h3 {
+    margin-top: 35px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.headSpace{
+    padding-top: 20px;
+}
+
 .logo {
     width:150px;
     
